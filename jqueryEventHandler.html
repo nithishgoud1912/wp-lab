@@ -14,20 +14,29 @@
     </style>
     <script>
         $(document).ready(function(){
+            $(".mrng").prop('disabled', false);
+            $(".aftrn").prop('disabled', false);
+            $(".evng").prop('disabled', false);
             $(".mrng").click(function(){
                 $(this).css("background-color", "green");
                 alert("Good Morning");
+                $(".aftrn").prop('disabled', true);
+                $(".evng").prop('disabled', true);
             });
             $(".aftrn").click(function(){
                 $(this).css("background-color", "red");
                 alert("Good Afternoon");
+                $(".mrng").prop('disabled', true);
+                $(".evng").prop('disabled', true);
             });
             $(".evng").click(function(){
                 $(this).css("background-color", "yellow");
                 alert("Good Evening");
+                $(".aftrn").prop('disabled', true);
+                $(".mrng").prop('disabled', true);
             });
         });
-        
+
     </script>
 </head>
 <body>
