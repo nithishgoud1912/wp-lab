@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jquery-4.0.0.js"></script>
+    <style>
+        .btn{
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+    <script>
+        $(document).ready(function(){
+            $(".mrng").click(function(){
+                $(this).css("background-color", "green");
+                alert("Good Morning");
+            });
+            $(".aftrn").click(function(){
+                $(this).css("background-color", "red");
+                alert("Good Afternoon");
+            });
+            $(".evng").click(function(){
+                $(this).css("background-color", "yellow");
+                alert("Good Evening");
+            });
+        });
+
+    </script>
+</head>
+<body>
+    <button class="mrng btn">Good Morning</button>
+    <button class="aftrn btn">Good Afternoon</button>
+    <button class="evng btn">Good Evening</button>
+</body>
+</html>
