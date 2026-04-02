@@ -10,7 +10,7 @@
             $(".submit-btn").click(function(event){
                 event.preventDefault();
                 let name = $("#name").val();
-                let email = $("#email").val();
+                let age = $("#age").val();
                 let courses = [];
                 $("input[name='course']:checked").each(function(){
                     courses.push($(this).val());
@@ -18,10 +18,10 @@
                 // convert into json format
                 let formData = {
                     name: name,
-                    email: email,
+                    age: age,
                     courses: courses
                 };
-                $(".json").html( "<pre>" + JSON.stringify(formData) + "</pre>" );
+                $(".json").html(JSON.stringify(formData));
             });
         });
     </script>
@@ -38,7 +38,7 @@
 <body>
     <form class="form">
         <input type="text" name="name" id="name" placeholder="Enter your name">
-        <input type="email" name="email" id="email" placeholder="Enter your email">
+        <input type="number" name="age" id="age" placeholder="Enter your age">
         <div class="checkboxes">
             <input type="checkbox" name="course" id="course1" value="jQuery">
             <label for="course1">Jquery</label>
