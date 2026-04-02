@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jquery-4.0.0.js"></script>
+    <script>
+        $(document).ready(function(){
+            $(".submit-btn").click(function(event){
+                event.preventDefault();
+                let name = $("#name").val();
+                let email = $("#email").val();
+                let courses = [];
+                $("input[name='course']:checked").each(function(){
+                    courses.push($(this).val());
+                });
+                // convert into json format
+                let formData = {
+                    name: name,
+                    email: email,
+                    courses: courses
+                };
+                $(".json").html( "<pre>" + JSON.stringify(formData) + "</pre>" );
+            });
+        });
+    </script>
+    <style>
+        .form{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 500px;
+            margin: 50px auto;
+        }
+    </style>
+</head>
+<body>
+    <form class="form">
+        <input type="text" name="name" id="name" placeholder="Enter your name">
+        <input type="email" name="email" id="email" placeholder="Enter your email">
+        <div class="checkboxes">
+            <input type="checkbox" name="course" id="course1" value="jQuery">
+            <label for="course1">Jquery</label>
+            <input type="checkbox" name="course" id="course2" value="JavaScript">
+            <label for="course2">JavaScript</label>
+            <input type="checkbox" name="course" id="course3" value="Python">
+            <label for="course3">Python</label>
+            <input type="checkbox" name="course" id="course4" value="Java">
+            <label for="course4">Java</label>
+        </div>
+        <button type="submit" class="submit-btn">Submit</button>
+        <div class="json"></div>
+    </form>
+</body>
+</html>

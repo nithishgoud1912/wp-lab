@@ -1,0 +1,40 @@
+<!-- an application to get position of elements using jquery offset(),position() -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="jquery-4.0.0.js"></script>
+    <style>
+      .container2{
+        top: 50px;
+        position: relative;
+        width: 100%;
+        height: 70vh;
+        border: 1px solid black;
+      }
+      .container {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        position: relative;
+        top: 100px;
+        left: 50px;
+      }
+    </style>
+    <script>
+      $(document).ready(function(){
+          $(".container").click(function(){
+              var offset = $(this).offset();
+              var position = $(this).position();
+              alert("Offset: " + offset.top + ", " + offset.left + "\nPosition: " + position.top + ", " + position.left);
+          })});
+    </script>
+  </head>
+  <body>
+    <div class="container2">
+      <div class="container"></div>
+    </div>
+  </body>
+</html>

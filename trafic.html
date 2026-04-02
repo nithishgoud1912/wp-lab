@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trafic Signals</title>
+    <style>
+      .main {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+      .traffic-light {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100px;
+        background-color: #333;
+        padding: 20px;
+        border-radius: 150px;
+      }
+      .light {
+        width: 60px;
+        height: 60px;
+        background-color: #111;
+        margin: 10px auto;
+        border-radius: 50%;
+      }
+      .circle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 80px;
+        height: 80px;
+        margin: 10px;
+        background-color: #444343;
+        border-radius: 50%;
+      }
+      .displayBlock {
+        display: block;
+      }
+      .redSvg {
+        animation: red-light 8s infinite;
+      }
+      .orangeSvg {
+        animation: orange-light 8s infinite;
+      }
+      .greenSvg {
+        animation: green-light 8s infinite;
+      }
+
+      @keyframes red-light {
+        0%,
+        37.5% {
+          opacity: 1;
+        }
+        37.51%,
+        100% {
+          opacity: 0;
+        }
+      }
+
+      @keyframes orange-light {
+        0%,
+        37.5% {
+          opacity: 0;
+        }
+        37.51%,
+        75% {
+          opacity: 1;
+        }
+        75.01%,
+        100% {
+          opacity: 0;
+        }
+      }
+
+      @keyframes green-light {
+        0%,
+        75% {
+          opacity: 0;
+        }
+        75.01%,
+        100% {
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <h2>Trafic lights</h2>
+      <div class="traffic-light">
+        <div class="circle">
+          <div class="light red">
+            <svg
+              class="redSvg"
+              viewBox="0 0 36 36"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+              aria-hidden="true"
+              role="img"
+              preserveAspectRatio="xMidYMid meet"
+              fill="#000000"
+            >
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g
+                id="SVGRepo_tracerCarrier"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></g>
+              <g id="SVGRepo_iconCarrier">
+                <circle fill="#DD2E44" cx="18" cy="18" r="18"></circle>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="circle">
+          <div class="light orange">
+            <svg
+              class="orangeSvg"
+              viewBox="0 0 36 36"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+              aria-hidden="true"
+              role="img"
+              preserveAspectRatio="xMidYMid meet"
+              fill="#000000"
+            >
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g
+                id="SVGRepo_tracerCarrier"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></g>
+              <g id="SVGRepo_iconCarrier">
+                <circle fill="#F4900C" cx="18" cy="18" r="18"></circle>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="circle">
+          <div class="light green">
+            <svg
+              class="greenSvg"
+              viewBox="0 0 36 36"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+              aria-hidden="true"
+              role="img"
+              preserveAspectRatio="xMidYMid meet"
+              fill="#000000"
+            >
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g
+                id="SVGRepo_tracerCarrier"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></g>
+              <g id="SVGRepo_iconCarrier">
+                <circle fill="#78B159" cx="18" cy="18" r="18"></circle>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

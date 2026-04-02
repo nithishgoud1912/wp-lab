@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <style>
+      header {
+        display: flex;
+        justify-content: center;
+      }
+      .logo {
+        height: 150px;
+      }
+      .main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .form {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      fieldset {
+        background-color: #fff;
+        width: 500px;
+        margin: 5px;
+        padding: 10px;
+        border: 1px solid #080808;
+        border-radius: 8px;
+        gap: 10px;
+        display: flex;
+        flex-direction: column;
+      }
+      button {
+        padding: 10px;
+        margin: 10px;
+        border-radius: 5px;
+        background-color: blue;
+        color: white;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img class="logo" src="CBIT.png" alt="logo" />
+    </header>
+    <div class="main">
+      <div class="form">
+        <form class="form" action="#" method="post">
+          <fieldset class="personal-info">
+            <legend>Personal Information</legend>
+            <div>
+              <label for="full-name">Full Name:</label>
+              <input
+                type="text"
+                id="full-name"
+                name="full-name"
+                required
+                placeholder="Enter your full name"
+              />
+            </div>
+            <div>
+              <label for="dob">Date of Birth:</label>
+              <input type="date" id="dob" name="dob" required />
+            </div>
+            <div>
+              <label>Gender:</label>
+              <input
+                type="radio"
+                id="male"
+                name="gender"
+                value="male"
+                required
+              />
+              <label for="male">Male</label>
+              <input
+                type="radio"
+                id="female"
+                name="gender"
+                value="female"
+                required
+              />
+              <label for="female">Female</label>
+            </div>
+            <div>
+              <label for="profile-photo">Profile Photo:</label>
+              <input
+                type="file"
+                id="profile-photo"
+                name="profile-photo"
+                accept="image/*"
+                required
+              />
+            </div>
+          </fieldset>
+          <fieldset class="contact-details">
+            <legend>Contact Details</legend>
+            <div>
+              <label for="email">Email ID:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="Enter your email"
+              />
+            </div>
+            <div>
+              <label for="mobile">Mobile Number:</label>
+              <input
+                type="tel"
+                id="mobile"
+                name="mobile"
+                required
+                placeholder="Enter your mobile number"
+                pattern="[0-9]{10}"
+              />
+            </div>
+            <div>
+              <label for="address">Address:</label>
+              <textarea
+                id="address"
+                name="address"
+                rows="4"
+                cols="50"
+                required
+                placeholder="Enter your address"
+              ></textarea>
+            </div>
+          </fieldset>
+          <fieldset class="academic-details">
+            <legend>Academic / Professional Details</legend>
+            <div>
+              <label for="course">Course Selection:</label>
+              <select id="course" name="course" required>
+                <option value="">Select a course</option>
+                <option value="computer-science">Computer Science</option>
+                <option value="business">Business</option>
+                <option value="engineering">Engineering</option>
+              </select>
+            </div>
+            <div>
+              <label>Skills / Interests:</label>
+              <div>
+                <input
+                  type="checkbox"
+                  id="programming"
+                  name="skills"
+                  value="programming"
+                />
+                <label for="programming">Programming</label>
+              </div>
+              <div>
+                <input
+                  type="checkbox"
+                  id="design"
+                  name="skills"
+                  value="design"
+                />
+                <label for="design">Design</label>
+              </div>
+              <div>
+                <input
+                  type="checkbox"
+                  id="marketing"
+                  name="skills"
+                  value="marketing"
+                />
+                <label for="marketing">Marketing</label>
+              </div>
+            </div>
+            <div>
+              <label for="experience">Experience Level:</label>
+              <input
+                type="range"
+                id="experience"
+                name="experience"
+                min="0"
+                max="10"
+                step="1"
+              />
+            </div>
+          </fieldset>
+          <fieldset class="account-info">
+            <legend>Account Information</legend>
+            <div>
+              <label for="username">Username:</label>
+              <input
+                type="text"
+                id="username"
+                name="username"
+                required
+                placeholder="Enter your username"
+                pattern="[a-zA-Z0-9]{5,15}"
+              />
+            </div>
+            <div>
+              <label for="password">Password:</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                required
+                placeholder="Enter your password"
+              />
+            </div>
+            <div>
+              <label for="confirm-password">Confirm Password:</label>
+              <input
+                type="password"
+                id="confirm-password"
+                name="confirm-password"
+                required
+                placeholder="Confirm your password"
+              />
+            </div>
+          </fieldset>
+          <fieldset class="additional">
+            <legend>Additional Information</legend>
+            <div>
+              <label for="age">Age:</label>
+              <input
+                type="number"
+                id="age"
+                name="age"
+                min="0"
+                max="120"
+                step="1"
+                required
+              />
+            </div>
+            <div>
+              <label for="favorite-color">Favorite Color:</label>
+              <input
+                type="color"
+                id="favorite-color"
+                name="favorite-color"
+                required
+              />
+            </div>
+            <div>
+              <label for="website">Personal Website:</label>
+              <input
+                type="url"
+                id="website"
+                name="website"
+                placeholder="https://example.com"
+              />
+            </div>
+            <div>
+              <label for="college-start-time">College Start Time:</label>
+              <input
+                type="time"
+                id="college-start-time"
+                name="college-start-time"
+              />
+            </div>
+          </fieldset>
+          <div>
+            <button class="button" type="submit">Submit</button>
+            <button class="button" type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(21, 235, 235, 0.253);
+    "
+  >
+    <div
+      style="
+        margin: 0;
+        padding: 15px;
+        border-radius: 25px;
+        width: 400px;
+        height: auto;
+        align-self: center;
+        background-color: aquamarine;
+      "
+    >
+      <form
+        style="display: flex; flex-direction: column; justify-content: center"
+      >
+        <h2>Registration Form using Inline CSS</h2>
+        <div
+          class="form"
+          style="display: flex; flex-direction: column; gap: 15px"
+        >
+          <div class="name">
+            <label for="full-name">Full Name:</label>
+            <input id="full-name" type="text" placeholder="full-name" />
+          </div>
+          <div class="pw">
+            <label for="password">Password:</label>
+            <input id="password" type="password" placeholder="password" />
+          </div>
+          <div class="username">
+            <label for="username">Username:</label>
+            <input id="username" type="text" placeholder="username" />
+          </div>
+          <div class="desc">
+            <label for="desc">Description:</label>
+            <textarea
+              id="desc"
+              type="text"
+              placeholder="Enter your Description"
+            ></textarea>
+          </div>
+          <div class="gender">
+            <label for="gender">Gender:</label>
+            <input id="male" type="radio" name="gender" value="Male" />
+            <label for="male">Male</label>
+            <input id="female" type="radio" name="gender" value="Female" />
+            <label for="female">Female</label>
+          </div>
+          <div class="section">
+            <label for="section">Section:</label>
+            <select>
+              <option value="cse1">CSE1</option>
+              <option value="cse2">CSE2</option>
+              <option value="cse3">CSE3</option>
+              <option value="cse4">CSE4</option>
+              <option value="cse5">CSE5</option>
+            </select>
+          </div>
+
+          <div class="upload">
+            <label for="myfile">Select a file:</label>
+            <input type="file" id="myfile" name="myfile" />
+          </div>
+
+          <div class="check">
+            <input type="checkbox" />Accept Terms and conditions
+          </div>
+          <div class="button">
+            <button
+              style="
+                padding: 5px;
+                background-color: rgb(207, 160, 29);
+                cursor: pointer;
+              "
+              type="submit"
+            >
+              Submit
+            </button>
+            <button
+              style="
+                padding: 5px;
+                background-color: rgb(226, 17, 17);
+                cursor: pointer;
+              "
+              type="reset"
+            >
+              Reset
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

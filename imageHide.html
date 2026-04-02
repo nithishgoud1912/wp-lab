@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jquery-4.0.0.js"></script>
+    <style>
+        .container{
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+        img{
+            width: 500px;
+        }
+        .btn{
+            width: 200px;
+        }
+    </style>
+    <script>
+        $(document).ready(function(){
+            $(".hide-btn").click(function(){
+                $("img").hide();
+            });
+            $(".show-btn").click(function(){
+                $("img").show();
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <img src="sudhee.jpg" alt="picture">
+        <button class="hide-btn btn">Hide Image</button>
+        <button class="show-btn btn">show Image</button>
+    </div>
+</body>
+</html>

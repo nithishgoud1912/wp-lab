@@ -1,0 +1,30 @@
+.square{
+    width: 25px;
+    height: 25px;
+}
+.black{
+    background-color: black;
+}
+.white{
+    background-color: white;
+}
+.chess{
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    height: 200px;
+}
+.chess1{
+    display: flex;
+}
+.chess2{
+    display: flex;
+}
+.box{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

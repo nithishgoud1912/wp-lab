@@ -1,0 +1,34 @@
+* {
+  background-color: beige;
+}
+Students {
+  margin: 30px;
+}
+student {
+  margin: 20px;
+  display: block;
+  border: 2px solid black;
+  padding: 20px;
+  background-color: rgb(166, 243, 243);
+}
+Name,
+Department,
+Email,
+CGPA,
+RollNo {
+  display: block;
+  background-color: rgb(166, 243, 243);
+  font-size: 20px;
+}
+Name {
+  color: blue;
+}
+Department {
+  color: green;
+}
+Email {
+  color: red;
+}
+CGPA {
+  color: purple;
+}

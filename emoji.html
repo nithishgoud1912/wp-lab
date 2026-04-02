@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+     
+    svg {
+      width: 350px;
+      height: 350px;
+      transition: transform 0.3s ease;
+    }
+
+    @keyframes eyesCycle {
+      0% {
+        opacity: 1;
+      }
+
+      30% {
+        opacity: 1;
+      }
+
+      33% {
+        opacity: 0;
+      }
+
+      36% {
+        opacity: 0;
+      }
+
+      39% {
+        opacity: 1;
+      }
+
+      70% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 1;
+      }
+    }
+
+    @keyframes eyesOpen {
+
+      0%,
+      28% {
+        opacity: 1;
+      }
+
+      32%,
+      70% {
+        opacity: 0;
+      }
+
+      74%,
+      100% {
+        opacity: 1;
+      }
+    }
+
+    @keyframes eyesClosed {
+
+      0%,
+      31% {
+        opacity: 0;
+      }
+
+      35%,
+      69% {
+        opacity: 1;
+      }
+
+      73%,
+      100% {
+        opacity: 0;
+      }
+    }
+
+    .eyes-open {
+      animation: eyesOpen 6s infinite;
+    }
+
+    .eyes-closed {
+      animation: eyesClosed 6s infinite;
+    }
+
+    @keyframes noseType1 {
+
+      0%,
+      48% {
+        opacity: 1;
+      }
+
+      52%,
+      100% {
+        opacity: 0;
+      }
+    }
+
+    @keyframes noseType2 {
+
+      0%,
+      48% {
+        opacity: 0;
+      }
+
+      52%,
+      100% {
+        opacity: 1;
+      }
+    }
+
+    .nose-line {
+      animation: noseType1 6s infinite;
+    }
+
+    .nose-triangle {
+      animation: noseType2 6s infinite;
+    }
+
+    @keyframes mouthSmile {
+
+      0%,
+      30% {
+        opacity: 1;
+      }
+
+      34%,
+      100% {
+        opacity: 0;
+      }
+    }
+
+    @keyframes mouthSad {
+
+      0%,
+      64% {
+        opacity: 0;
+      }
+
+      68%,
+      100% {
+        opacity: 1;
+      }
+    }
+
+    .mouth-smile {
+      animation: mouthSmile 6s infinite;
+    }
+
+    .mouth-sad {
+      animation: mouthSad 6s infinite;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Emoji</h2>
+  <svg viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+    <!-- Face -->
+    <circle cx="75" cy="75" r="65" fill="#FFD700" stroke="black" stroke-width="2"></circle>
+
+    <g class="eyes-open">
+      <circle cx="50" cy="55" r="10" fill="black"></circle>
+      <circle cx="100" cy="55" r="10" fill="black"></circle>
+    </g>
+
+    <g class="eyes-closed">
+      <line x1="40" y1="55" x2="60" y2="55" stroke="black" stroke-width="3" stroke-linecap="round"></line>
+      <line x1="90" y1="55" x2="110" y2="55" stroke="black" stroke-width="3" stroke-linecap="round"></line>
+    </g>
+
+    <line x1="75" y1="70" x2="75" y2="85" stroke="black" stroke-width="2.5" stroke-linecap="round" class="nose-line">
+    </line>
+
+    <polygon points="75,65 70,85 80,85" fill="black" class="nose-triangle"></polygon>
+
+    <path d="M 50 95 Q 75 110 100 95" stroke="black" stroke-width="2.5" fill="none" stroke-linecap="round"
+      class="mouth-smile"></path>
+
+    <path d="M 50 105 Q 75 90 100 105" stroke="black" stroke-width="2.5" fill="none" stroke-linecap="round"
+      class="mouth-sad"></path>
+  </svg>
+</body>
+</html>

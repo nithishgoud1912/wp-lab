@@ -1,0 +1,22 @@
+* {
+  background-color: aquamarine;
+}
+library {
+  margin: 30px;
+}
+book {
+  margin: 20px;
+  display: block;
+  border: 2px solid black;
+  padding: 20px;
+  background-color: rgb(231, 230, 129);
+}
+title,
+dept,
+price,
+available,
+author {
+  display: block;
+  background-color: rgb(231, 230, 129);
+  font-size: 20px;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="jquery-4.0.0.js"></script>
+  <style>
+    .container{
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      justify-content: center;
+      align-items: center;
+    }
+    img{
+      width: 500px;
+      position: relative;
+    }
+  </style>
+  <script>
+    $(document).ready(function(){
+      $(".slide-up").click(function(){
+        $("img").animate({bottom: '+=200px'},500);
+      });
+      $(".slide-left").click(function(){
+        $("img").animate({right: '+=200px'},500);
+      });
+      $(".slide-right").click(function(){
+        $("img").animate({left: '+=200px'},500);
+      });
+      $(".slide-down").click(function(){
+        $("img").animate({top: '+=200px'},500);
+      });
+      $(".fade-in").click(function(){
+        $("img").fadeIn(500);
+      });
+      $(".fade-out").click(function(){
+        $("img").fadeOut(500);
+      });
+    });
+  </script>
+</head>
+<body>
+  <div class="container">
+    <img src="sudhee.jpg" alt="Sudhee">
+    <div class="buttons">
+      <button class="slide-up">Slide up</button>
+      <button class="slide-right">Slide right</button>
+      <button class="slide-left">Slide left</button>
+      <button class="slide-down">Slide down</button>
+      <button class="fade-in">Fade-In</button>
+      <button class="fade-out">Fade-out</button>
+    </div>
+  </div>
+</body>
+</html>

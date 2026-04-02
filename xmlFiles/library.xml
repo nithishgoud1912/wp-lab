@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="library.css" type="text/css"?>
+<library xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="library.xsd">
+	<book ID="1">
+		<title>Full Stack Web Development</title>
+		<author>ABC</author>
+		<dept>CSE</dept>
+		<price>100.0</price>
+		<available>true</available>
+	</book>
+	<book ID="2">
+		<title>C Language</title>
+		<author>DEF</author>
+		<dept>ECE</dept>
+		<price>150.0</price>
+		<available>false</available>
+	</book>
+	<book ID="3">
+		<title>JS</title>
+		<author>GHI</author>
+		<dept>CSE</dept>
+		<price>120.0</price>
+		<available>true</available>
+	</book>
+</library>
