@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Program 4</title>
+</head>
+<body>
+  <div id="app">
+    <textarea v-model="message" rows="4" cols="30"></textarea>
+    <p>You typed: {{ message }}</p>
+  </div>
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script>
+    Vue.createApp({
+      data() {
+        return {
+          message: ""
+        }
+      }
+    }).mount("#app");
+  </script>
+</body>
+</html>

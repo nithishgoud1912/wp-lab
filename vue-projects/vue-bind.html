@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Attribute Binding Demo</title>
+</head>
+<body>
+  <div id="app">
+    <a :href="url" target="_blank">Visit {{ siteName }}</a>
+    <br><br>
+    
+    <button @click="toggleLink">Switch to Google</button>
+  </div>
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script>
+    Vue.createApp({
+      data() {
+        return {
+          url: "https://vuejs.org",
+          siteName: "Vue.js"
+        }
+      },
+      methods: {
+        toggleLink() {
+          this.url = "https://google.com";
+          this.siteName = "Google";
+        }
+      }
+    }).mount("#app");
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Program 16</title>
+</head>
+<body>
+  <div id="app">
+    <button @click="visible = !visible">Toggle Message</button>
+    <p v-show="visible">This message can be shown or hidden.</p>
+  </div>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script>
+    Vue.createApp({
+      data() {
+        return {
+          visible: true
+        }
+      }
+    }).mount("#app");
+  </script>
+</body>
+</html>

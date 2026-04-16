@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vue v-model Demo</title>
+</head>
+<body>
+  <div id="app">
+    <h2>{{ message }}</h2>
+    <input type="text" v-model="message" placeholder="Type to change the heading">
+    <p>Current state value: <strong>{{ message }}</strong></p>
+  </div>
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script>
+    const app = Vue.createApp({
+      data() {
+        return {
+          message: "Welcome to Vue.js"
+        }
+      }
+    });
+    app.mount("#app");
+  </script>
+</body>
+</html>

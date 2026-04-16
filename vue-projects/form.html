@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Program 10</title>
+</head>
+<body>
+  <div id="app">
+    Name: <input type="text" v-model="name"><br><br>
+    Age: <input type="number" v-model="age"><br><br>
+    <h3>{{ name }} is {{ age }} years old.</h3>
+  </div>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script>
+    Vue.createApp({
+      data() {
+        return {
+          name: "",
+          age: ""
+        }
+      }
+    }).mount("#app");
+  </script>
+</body>
+</html>

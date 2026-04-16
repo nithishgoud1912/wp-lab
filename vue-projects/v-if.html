@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Conditional Rendering Demo</title>
+</head>
+<body>
+  <div id="app">
+    <p v-if="status" style="color: green;">✔ Student is Present</p>
+    <p v-else style="color: red;">✘ Student is Absent</p>
+
+    <button @click="status = !status">Toggle Attendance</button>
+  </div>
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script>
+    Vue.createApp({
+      data() {
+        return {
+          status: true // Initial state
+        }
+      }
+    }).mount("#app");
+  </script>
+</body>
+</html>

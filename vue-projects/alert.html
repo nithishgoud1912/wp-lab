@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Program 9</title>
+</head>
+<body>
+  <div id="app">
+    <button @click="showMessage">Click Here</button>
+  </div>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script>
+    Vue.createApp({
+      methods: {
+        showMessage() {
+          alert("Button clicked successfully");
+        }
+      }
+    }).mount("#app");
+  </script>
+</body>
+</html>
