@@ -1,0 +1,17 @@
+{
+  "students": [
+    {
+      "name": "nani",
+      "email": "nanigoud@gmail.com",
+      "course": "WP",
+      "id": "cMTcBWOq-Q4"
+    },
+    {
+      "name": "nithish",
+      "email": "nithish@gmail.com",
+      "course": "DBMS",
+      "id": "9eEtbws3-90"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
