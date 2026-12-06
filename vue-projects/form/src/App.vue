@@ -1,44 +1,38 @@
 <script setup>
-  import { ref, computed } from 'vue';
+  import { ref } from 'vue';
 
 const name = ref('');
 const age = ref('');
 const department = ref('');
-const showOutput = ref(false);
-
-const outputMessage = computed(() => {
-  if (name.value && age.value && department.value) {
-    return `${name.value} is ${age.value} year old and belongs to the ${department.value} department.`;
-  } else {
-    return '';
-  }
-});
+const outputMessage = ref('');
 
 const handleSubmit = () => {
-  if (name.value && age.value && department.value) {
-    showOutput.value = true;
-  } else {
-    alert('Please fill in all fields');
+  const fullName = name.value.trim();
+  if (!fullName || !Number.isInteger(age.value) || age.value < 1 || !department.value) {
+    outputMessage.value = '';
+    return;
   }
+  outputMessage.value = `${fullName} is ${age.value} years old and belongs to the ${department.value} department.`;
 };
 </script>
 
 <template>
   <h1>Form</h1>
   <form @submit.prevent="handleSubmit">
-    <label for="fullName">Full Name:</label>
-    <input type="text" id="name" v-model="name" placeholder="Enter your name:">
-    <label for="Age">Age :</label>
-    <input type="number" id="age" v-model="age" placeholder="Enter your age">
-    <label for="Dept">Department</label>
-    <select name="Dept" id="dept" v-model="department">
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" v-model="name" required placeholder="Enter your name:">
+    <label for="age">Age :</label>
+    <input type="number" id="age" v-model.number="age" min="1" step="1" required placeholder="Enter your age">
+    <label for="dept">Department</label>
+    <select name="Dept" id="dept" v-model="department" required>
+      <option value="" disabled>Select department</option>
       <option value="CSE">CSE</option>
       <option value="ECE">ECE</option>
       <option value="IT">IT</option>
       <option value="Civil">Civil</option>
     </select>
     <button type="submit">Submit</button>
-    <p v-if="showOutput">{{ outputMessage }}</p>
+    <p v-if="outputMessage">{{ outputMessage }}</p>
   </form>
 </template>
 

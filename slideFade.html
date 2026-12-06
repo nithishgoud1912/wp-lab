@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
-  <script src="jquery-4.0.0.js"></script>
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
   <style>
     .container{
       width: 100%;
@@ -18,15 +18,17 @@
     img{
       width: 500px;
       position: relative;
+      top: 0;
+      left: 0;
     }
   </style>
   <script>
     $(document).ready(function(){
       $(".slide-up").click(function(){
-        $("img").animate({bottom: '+=200px'},500);
+        $("img").animate({top: '-=200px'},500);
       });
       $(".slide-left").click(function(){
-        $("img").animate({right: '+=200px'},500);
+        $("img").animate({left: '-=200px'},500);
       });
       $(".slide-right").click(function(){
         $("img").animate({left: '+=200px'},500);

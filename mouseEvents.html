@@ -5,7 +5,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <script src="jquery-4.0.0.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
     <style>
       .area {
         margin: 10px 0;
@@ -18,13 +18,13 @@
     </style>
     <script>
       $(document).ready(function(){
-          $(".singleClick-area").click(function(){
+          $(".singleClick-area").on("click", function(event){
               alert("Clicked at: " + event.pageX + ", " + event.pageY);
           });
-          $(".doubleClick-area").dblclick(function(){
+          $(".doubleClick-area").on("dblclick", function(event){
               alert("Double Clicked at: " + event.pageX + ", " + event.pageY);
           });
-          $(".mouseMove-area").mousemove(function(){
+          $(".mouseMove-area").on("mousemove", function(event){
               alert("Mouse moved at: " + event.pageX + ", " + event.pageY);
           });
       });

@@ -22,8 +22,18 @@ See [Vite Configuration Reference](https://vite.dev/config/).
 ## Project Setup
 
 ```sh
-npm install
+npm ci
 ```
+
+### Start the example API
+
+The frontend reads student records from the bundled JSON Server API. Start it in one terminal:
+
+```sh
+npx --no-install json-server db.json --port 3000
+```
+
+Then, in a second terminal in this same directory:
 
 ### Compile and Hot-Reload for Development
 
